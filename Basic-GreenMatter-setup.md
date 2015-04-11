@@ -39,7 +39,7 @@ Simply apply the theme to your application like this:
 ### 4. Extend MatActivity
 You have to extend the MatActivity class in stead of activity. For example:
 ``` java
-public class MyActivity extends AccentActivity {
+public class MyActivity extends MatActivity {
 	@Override
 	protected void onCreate(Bundle savedInstanceState) {
 		super.onCreate(savedInstanceState);
