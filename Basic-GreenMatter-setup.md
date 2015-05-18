@@ -7,7 +7,7 @@ dependencies {
     repositories {
         jcenter()
     }
-    compile 'com.negusoft.greenmatter:GreenMatter:0.5-alpha'
+    compile 'com.negusoft.greenmatter:GreenMatter:0.7-alpha'
 }
 ```
 
