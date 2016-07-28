@@ -1,4 +1,8 @@
-This document explains the steps to use GreenMatter on your project. Remember that this is only valid for projects with a minimum SDK version of 14 (Ice Cream Sandwich 4.0) or higher. It is also a basic setup, more advanced topics are discussed in other documents.
+This document explains the steps to use GreenMatter on your project. Remember that this is only valid for projects with a minimum SDK version of 14 (Ice Cream Sandwich 4.0) or higher. 
+
+**PLEASE NOTE: This library currently does not work on Android Marshmallow 6.0+ builds**
+
+This example shows a basic setup, more advanced topics are discussed in other documents.
 
 ###  1. Add GreenMatter gradle dependency
 GreenMatter is available on jCenter, so you can just add the dependency to your _build.gradle_ file:
